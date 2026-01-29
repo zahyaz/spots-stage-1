@@ -1,0 +1,123 @@
+@font-face {
+  font-family: "lovey-dovey" ;
+  src: url("./vendor/fonts/PuffyLove.ttf");
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;                                      
+ 
+}
+
+
+#one { 
+
+padding: 49px;
+background-color: rgb(17, 17, 184);
+font-family:'lovey-dovey', Courier, monospace;
+font-size: 50px;
+
+}
+
+
+
+#two { 
+    padding: 40px;
+    background-color: rgb(168, 168, 232);
+    font-family: "Emilys Candy";
+ }
+
+
+#three  
+ { 
+    padding: 40px;
+    background-color: rgb(168, 168, 232);
+}
+#four 
+ {  
+    padding: 40px;
+    background-color: rgb(168, 168, 232);
+}
+#five
+ {
+    padding: 40px;
+    background-color: rgb(168, 168, 232);
+}
+#six
+ {
+    padding: 40px;
+    background-color: rgb(168, 168, 232);
+}
+#seven
+ {
+    padding: 40px;
+    background-color: rgb(168, 168, 232);
+}
+#eight
+ {
+    padding: 40px;
+    background-color: rgb(168, 168, 232);
+}
+#nine
+ {
+    padding: 40px;
+    background-color: rgb(168, 168, 232);
+}
+
+
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;                                      
+ 
+}
+
+@media (min-width :1920px){
+
+
+
+#one { 
+
+padding: 40px;
+background-color: rgb(11, 212, 15);
+
+}
+
+
+
+}
+
+
+
+@media (min-width: 959px) and (max-width:1919px) {
+  /*tablets*/
+
+
+#one { 
+
+padding: 40px;
+background-color: rgb(234, 128, 222);
+
+}
+
+
+}
+
+
+
+@media (max-width:958px) {
+
+  /*phones*/
+
+
+#one { 
+
+padding: 40px;
+background-color: rgb(226, 236, 135);
+
+}
+
+
+}
